@@ -1,0 +1,14 @@
+{
+  "universe_usage_history": [
+    { "universe": "descriptive", "assignment_id": "poc-speed-2026-08-28", "cast_at": "2026-08-28T07:23:45Z" }
+  ],
+  "assignment_cast_snapshots": {
+    "poc-speed-2026-08-28": {
+      "universe": "descriptive",
+      "cast_at": "2026-08-28T07:23:45Z",
+      "owner": "Robér Hinz",
+      "project": "POC-speed shop; first build: interactive Rock-Paper-Scissors CLI in Python",
+      "members": ["lead", "speckit", "implementer", "tester", "admin"]
+    }
+  }
+}
