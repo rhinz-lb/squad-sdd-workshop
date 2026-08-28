@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "lead": { "persistent_name": "Lead", "universe": "descriptive", "created_at": "2026-08-28T07:23:45Z", "legacy_named": false, "status": "active", "role": "Lead / Planner", "model": "claude-opus-4.8" },
+    "speckit": { "persistent_name": "SpecKit", "universe": "descriptive", "created_at": "2026-08-28T07:23:45Z", "legacy_named": false, "status": "active", "role": "Spec-Kit Expert", "model": "claude-opus-4.8" },
+    "implementer": { "persistent_name": "Implementer", "universe": "descriptive", "created_at": "2026-08-28T07:23:45Z", "legacy_named": false, "status": "active", "role": "Implementer", "model": "claude-sonnet-4.6" },
+    "tester": { "persistent_name": "Tester", "universe": "descriptive", "created_at": "2026-08-28T07:23:45Z", "legacy_named": false, "status": "active", "role": "Tester", "model": "claude-haiku-4.5" },
+    "admin": { "persistent_name": "Admin", "universe": "descriptive", "created_at": "2026-08-28T07:23:45Z", "legacy_named": false, "status": "active", "role": "Admin", "model": "claude-haiku-4.5" }
+  }
+}
